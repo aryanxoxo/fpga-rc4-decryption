@@ -1,4 +1,6 @@
-# RC4 Decryption Circuit with Modular FSM Design
+﻿# RC4 Decryption Circuit with Modular FSM Design
+
+> Public archive note: this repository is a portfolio/demo-safe version prepared from private working repositories/materials; sensitive details, credentials, raw logs, and proprietary context are intentionally omitted.
 
 Source archive for a Verilog/VHDL RC4 decryption circuit targeting the DE1-SoC FPGA workflow. The project separates memory blocks, key-search control logic, display decoding, and a top-level integration used to test encrypted message recovery.
 
